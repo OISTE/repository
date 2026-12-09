@@ -10,8 +10,8 @@ title: |
  OISTE/WISeKey Global Trust Model CP/CPS
 author:
  - OISTE Policy Approval Authority
-subtitle: Version 4.2
-date: August 31, 2026 (Release 4.2)
+subtitle: Version 4.2.1
+date: December 8, 2026 (Release 4.2.1)
 copyright: |
  Copyright 2026 OISTE Foundation. 
  This work is licensed under the Creative Commons Attribution 4.0 International license.
@@ -38,6 +38,7 @@ include-before: |
   | 4.1.3 | 26/2/2026 | Updated CA Hierarchies | Pedro Fuentes |
   | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
   | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
+  | 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
   \newpage
 ---
 
@@ -87,9 +88,9 @@ This combined CP/CPS explicitly adheres to the latest published version of, at l
 
 | Name | OISTE/WISeKey Global Trust Model Certificate Policy/Certification Practices Statement (CP/CPS) |
 | --- | --- |
-| Version | 4.2 |
+| Version | 4.2.1 |
 | OID | 2.16.756.5.14.7.1 |
-| Issuance date | 31/08/2026 |
+| Issuance date | 08/12/2026 |
 | Location | This document is linked in https://oiste.org/repository and https://wisekey.com/repository |
 
 ## 1.3 PKI participants
@@ -2341,6 +2342,7 @@ No stipulation.
 | Subject Name | Fingerprint | Allowed usage |
 | --- | --- | --- |
 | CN=WISeKey CertifyID Client ECC CA 1, O=WISeKey, C=CH | `1F5233119B894DB95B4A3737397366457B566308CF8E30C4D2935EA7049013D0` | Client Authentication, Secure Email, Document Signing |
+| CN=WISeKey CertifyID Client ECC CA 2, O=WISeKey, C=CH | `40EE90F8C586CCB64827C6AD7487374B0B00CE8F573D8C98AB8CD47BD186EC7B` | Secure Email |
 
 ## New OISTE Root for Client/Personal certificates (RSA) "Generation 1"
 
@@ -2371,6 +2373,8 @@ No stipulation.
 | CN=WISeKey CertifyID Server ECC CA 1, O=WISeKey, C=CH | `042FCAA086492C92FB02A82AC957489E5C61E47B6E9A6901BBB548A8AC88A380` | TLS Certificates |
 | CN=WISeKey CertifyID Server ECC CA 2, O=WISeKey, C=CH | `4D9D5F52BBE26DB419698A4C7DDC268FBEF3A07915A712F0947FAAE96FB92E93` | TLS Certificates |
 | CN=TuringSign ECC Secure CA 3, O=TuringSign Global SA, C=CH | `7AF2B5644C9FD0D1E73F58047DCF0F5346C6551A84D61A49FBC64B595ACEC72F` | TLS Certificates |
+| CN=WISeKey CertifyID Server ECC CA 3, O=WISeKey, C=CH | `05C19F0AD395178E99FE3ED702B4FC6BE23D2FD482C7768DAB1FEE664192A297` | TLS Certificates |
+| CN=TuringSign ECC Secure CA 4, O=TuringSign Global SA, C=CH | `85A0F363506DC5AB541A63C871B726B6243DD7599D60BD577D73D024CA852956` | TLS Certificates |
 
 ## New OISTE Root for TLS Server certificates (RSA) "Generation 1"
 
@@ -2489,7 +2493,7 @@ Note: In all cases, serial numbers in new certificates contain at least 64 bits 
 | **Serial Number** | Unique value assigned by Root CA | 33:00:00:... | **Mandatory** |
 | **Signature Algorithm** | sha256/384/512WithRSAEncryption<br>ecdsa-with-SHA256/384/512 | sha256WithRSAEncryption | **Mandatory** |
 | **Issuer** | Root CA Subject Name | C=CH, O=WISeKey, OU=OISTE Foundation Endorsed, CN=OISTE WISeKey Global Root GB CA | **Mandatory** |
-| **Validity Period**  | Determined by Root CA; typically 10–25 years | 2020-07-04 → 2035-07-04 | **Mandatory** |
+| **Validity Period**  | Determined by Root CA. Regulatory limits apply; typically <10 years | 2020-07-04 → 2035-07-04 | **Mandatory** |
 | **Subject** | Issuing CA identity | C=CH, O=WISeKey, CN=WISeKey CertifyID SSL GB CA 2 | **Mandatory** |
 | **Public Key Algorithm / Size** | RSA 2048/3072/4096 or EC P-256/P-384 | RSA 2048 | **Mandatory** |
 | **Basic Constraints (critical)** | CA:TRUE, pathlen:0 | CA:TRUE, pathlen:0 | **Mandatory**; ensures this is a subordinated CA capable of issuing end-entity certificates |
@@ -2737,6 +2741,7 @@ When issued by publicly-trusted Issuing CAs covered by this CPS, these certifica
 | 4.1.3 | 26/2/2026 | Updated CA Hierarchies | Pedro Fuentes |
 | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
 | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
+| 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
 
 
 ## Previous versions
