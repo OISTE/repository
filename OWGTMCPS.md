@@ -11,7 +11,7 @@ title: |
 author:
  - OISTE Policy Approval Authority
 subtitle: Version 4.2.2
-date: December 11, 2026 (Release 4.2.2)
+date: December 14, 2026 (Release 4.2.2)
 copyright: |
  Copyright 2026 OISTE Foundation. 
  This work is licensed under the Creative Commons Attribution 4.0 International license.
@@ -39,7 +39,7 @@ include-before: |
   | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
   | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
   | 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
-  | 4.2.2 | 11/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
+  | 4.2.2 | 14/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
   \newpage
 ---
 
@@ -91,7 +91,7 @@ This combined CP/CPS explicitly adheres to the latest published version of, at l
 | --- | --- |
 | Version | 4.2.2 |
 | OID | 2.16.756.5.14.7.1 |
-| Issuance date | 11/12/2026 |
+| Issuance date | 14/12/2026 |
 | Location | This document is linked in https://oiste.org/repository and https://wisekey.com/repository |
 
 ## 1.3 PKI participants
@@ -2744,7 +2744,7 @@ When issued by publicly-trusted Issuing CAs covered by this CPS, these certifica
 | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
 | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
 | 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
-| 4.2.2 | 11/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
+| 4.2.2 | 14/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
 
 
 ## Previous versions
