@@ -10,8 +10,8 @@ title: |
  OISTE/WISeKey Global Trust Model CP/CPS
 author:
  - OISTE Policy Approval Authority
-subtitle: Version 4.2.1
-date: December 8, 2026 (Release 4.2.1)
+subtitle: Version 4.2.2
+date: December 14, 2026 (Release 4.2.2)
 copyright: |
  Copyright 2026 OISTE Foundation. 
  This work is licensed under the Creative Commons Attribution 4.0 International license.
@@ -39,6 +39,7 @@ include-before: |
   | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
   | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
   | 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
+  | 4.2.2 | 14/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
   \newpage
 ---
 
@@ -88,9 +89,9 @@ This combined CP/CPS explicitly adheres to the latest published version of, at l
 
 | Name | OISTE/WISeKey Global Trust Model Certificate Policy/Certification Practices Statement (CP/CPS) |
 | --- | --- |
-| Version | 4.2.1 |
+| Version | 4.2.2 |
 | OID | 2.16.756.5.14.7.1 |
-| Issuance date | 08/12/2026 |
+| Issuance date | 14/12/2026 |
 | Location | This document is linked in https://oiste.org/repository and https://wisekey.com/repository |
 
 ## 1.3 PKI participants
@@ -2328,6 +2329,7 @@ No stipulation.
 | --- | --- | --- |
 | CN=WISeKey CertifyID Advanced GC CA 1, O=WISeKey, C=CH | `387D496B92202D4C443CD94FF42DA17DF2F1E68E244C2FBBA7E294DBDD11357B` | TLS Certificates |
 | CN=WISeKey CertifyID SSL GC CA 1, O=WISeKey, C=CH | `B05E05CFCBF81813EC30FA3F74920AA23FED367E147CC81E1121F64698449D0F` | TLS Certificates |
+| CN=WISeKey CertifyID SSL GC CA 2, O=WISeKey, C=CH | `1283E14EE800D398EC373255A4618EA68FEAFC61735A4F269E0043B6934128EF` | TLS Certificates |
 
 ## New OISTE Root for Client/Personal certificates (ECC) "Generation 1"
 
@@ -2742,6 +2744,7 @@ When issued by publicly-trusted Issuing CAs covered by this CPS, these certifica
 | 4.1.4 | 31/3/2026 | Corrected typo about key generation | Pedro Fuentes |
 | 4.2 | 31/8/2026 | Wording improvements and alignment with CABF Baseline Requirements | Pedro Fuentes |
 | 4.2.1 | 8/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
+| 4.2.2 | 14/12/2026 | Updated CA Hierarchies | Pedro Fuentes |
 
 
 ## Previous versions
